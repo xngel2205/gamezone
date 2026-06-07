@@ -1,0 +1,12 @@
+[
+  {
+    "condition": "nuevo",
+    "distributor": "garena",
+    "title": "Fri señal",
+    "price": 500000.0,
+    "platform": "movil",
+    "stock": 0,
+    "genre": "Masculino",
+    "gameType": "physical"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "V-001",
+    "quantity": 24,
+    "unitPrice": 500000.0,
+    "total": 1.2E7,
+    "saleDate": "2026-06-07T15:45:34.891885700",
+    "videoGame": {
+      "condition": "nuevo",
+      "distributor": "garena",
+      "title": "Fri señal",
+      "price": 500000.0,
+      "platform": "movil",
+      "stock": 1,
+      "genre": "Masculino",
+      "gameType": "physical"
+    }
+  },
+  {
+    "id": "V-002",
+    "quantity": 1,
+    "unitPrice": 500000.0,
+    "total": 500000.0,
+    "saleDate": "2026-06-07T15:45:51.709720800",
+    "videoGame": {
+      "condition": "nuevo",
+      "distributor": "garena",
+      "title": "Fri señal",
+      "price": 500000.0,
+      "platform": "movil",
+      "stock": 0,
+      "genre": "Masculino",
+      "gameType": "physical"
+    }
+  }
+]
